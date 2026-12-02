@@ -1,0 +1,86 @@
+{
+  "LastModified": "2026-11-30T16:24:52.6929845+02:00",
+  "Saves": {
+    "characters": [
+      {
+        "$type": "characters",
+        "Characters": [
+          {
+            "Id": 1,
+            "Name": "Aragorn",
+            "ClassName": "Warrior",
+            "Health": 150,
+            "MaxHealth": 150,
+            "BaseAttack": 20,
+            "BaseDefense": 10
+          },
+          {
+            "Id": 2,
+            "Name": "Gandalf",
+            "ClassName": "Mage",
+            "Health": 74,
+            "MaxHealth": 90,
+            "BaseAttack": 30,
+            "BaseDefense": 4
+          },
+          {
+            "Id": 3,
+            "Name": "Legolas",
+            "ClassName": "Archer",
+            "Health": 110,
+            "MaxHealth": 110,
+            "BaseAttack": 24,
+            "BaseDefense": 6
+          }
+        ],
+        "Items": [
+          {
+            "Id": 1,
+            "Name": "Iron Sword",
+            "AttackBonus": 8,
+            "DefenseBonus": 2,
+            "AllowedClass": "Warrior"
+          },
+          {
+            "Id": 2,
+            "Name": "Elder Staff",
+            "AttackBonus": 12,
+            "DefenseBonus": 0,
+            "AllowedClass": "Mage"
+          },
+          {
+            "Id": 3,
+            "Name": "Elven Bow",
+            "AttackBonus": 10,
+            "DefenseBonus": 1,
+            "AllowedClass": "Archer"
+          }
+        ],
+        "Abilities": [
+          {
+            "Id": 1,
+            "Name": "Heavy Strike",
+            "Power": 15,
+            "AllowedClass": "Warrior"
+          },
+          {
+            "Id": 2,
+            "Name": "Fireball",
+            "Power": 20,
+            "AllowedClass": "Mage"
+          },
+          {
+            "Id": 3,
+            "Name": "Double Shot",
+            "Power": 18,
+            "AllowedClass": "Archer"
+          }
+        ],
+        "EquippedItems": [],
+        "LearnedAbilities": [],
+        "SaveName": "slot1",
+        "LastModified": "2026-11-30T16:24:52.6856065+02:00"
+      }
+    ]
+  }
+}
